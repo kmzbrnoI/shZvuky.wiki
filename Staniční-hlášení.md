@@ -11,7 +11,7 @@ Tento dokument vychází z [gDocs draftu](https://docs.google.com/document/d/1yR
 
 Texty v závorkách jdou vypnout/zapnout pomocí konfigurace hlášení.
 
-### Speciální hlášení (adresář spec)
+### Speciální hlášení (adresář `spec`)
 
 1. posun:
    * “Pozor, ve stanici se posunuje, dejte pozor!”
@@ -28,10 +28,10 @@ Texty v závorkách jdou vypnout/zapnout pomocí konfigurace hlášení.
 
 ### Běžná hlášení (konkrétní adresáře níže)
 
-1. trainType
-2. stations
-3. numbers
-4. parts
+1. `trainType`
+2. `stations`
+3. `numbers`
+4. `parts`
 
 ## Hierarchie sad zvuků
 
