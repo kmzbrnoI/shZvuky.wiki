@@ -14,17 +14,17 @@ Texty v závorkách jdou vypnout/zapnout pomocí konfigurace hlášení.
 ### Speciální hlášení (adresář spec)
 
 1. posun:
- * “Pozor, ve stanici se posunuje, dejte pozor!”
- * “Pozor, ve stanici se posunuje, dbejte zvýšené opartnosti.”
- * “Nevstupujte do kolejiště, probíhá posun.”
- * “Ve stanici se posunuje, nevstupujte do kolejiště!”
- * “Vážení cestující, u první koleje se posunuje, dbejte zvýšené opatrnosti.”
- * “Pozor, u 3. Koleje probíhá posun.”
+   * “Pozor, ve stanici se posunuje, dejte pozor!”
+   * “Pozor, ve stanici se posunuje, dbejte zvýšené opartnosti.”
+   * “Nevstupujte do kolejiště, probíhá posun.”
+   * “Ve stanici se posunuje, nevstupujte do kolejiště!”
+   * “Vážení cestující, u první koleje se posunuje, dbejte zvýšené opatrnosti.”
+   * “Pozor, u 3. Koleje probíhá posun.”
 2. nesahat
- * “Žádáme návštěvníky, aby se nedotýkali modelů.”
- * “Žádáme návštěvníky, aby se neopírali o kolejiště.”
+   * “Žádáme návštěvníky, aby se nedotýkali modelů.”
+   * “Žádáme návštěvníky, aby se neopírali o kolejiště.”
 3. intro
- * “Vítáme vás na výstavě železničních modelů.”
+   * “Vítáme vás na výstavě železničních modelů.”
 
 ### Běžná hlášení (konkrétní adresáře níže)
 
